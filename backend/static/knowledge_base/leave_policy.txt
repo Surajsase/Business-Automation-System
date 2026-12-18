@@ -1,0 +1,8 @@
+# Employee Leave Policy
+
+1. Annual Leave: Employees are entitled to 20 days of paid annual leave per calendar year.
+2. Sick Leave: Employees get 10 days of paid sick leave. A doctor's note is required for more than 3 consecutive days.
+3. Parental Leave: New parents are entitled to 12 weeks of paid parental leave.
+4. Unpaid Leave: Can be requested for up to 3 months, subject to manager approval.
+
+For any questions, contact HR at hr@company.com.
